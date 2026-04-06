@@ -6,7 +6,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 echo 'Cloning repository...'
-                git 'https://github.com/Giteshag27/jenkins-demo-pipeline.git'
+                git branch: 'main', url: 'https://github.com/Giteshag27/jenkins-demo-pipeline.git'
             }
         }
 
